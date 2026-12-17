@@ -1,0 +1,10 @@
+<svg width="80" height="48" viewBox="0 0 80 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="wide">
+<rect class="themeable" x="4" y="4" width="72" height="40" rx="4" fill="#D8D2C7"/>
+<rect class="themeable-2" x="10" y="30" width="36" height="10" rx="2" fill="#B3AC9E"/>
+<rect class="themeable-2" x="52" y="8" width="20" height="32" rx="2" fill="#B3AC9E"/>
+<rect class="accent-white" x="14" y="10" width="28" height="14" rx="1.5" fill="#FAF8F2"/>
+<line class="neutral" x1="18" y1="15" x2="38" y2="15" stroke="#B3AC9E" stroke-width="1.5"/>
+<line class="neutral" x1="18" y1="19" x2="38" y2="19" stroke="#B3AC9E" stroke-width="1.5"/>
+</g>
+</svg>

@@ -1,0 +1,12 @@
+<svg width="160" height="112" viewBox="0 0 160 112" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="couchCornerSmall">
+<rect id="seat" class="themeable" x="13" y="13" width="44" height="44" rx="5" fill="#D8D2C7"/>
+<rect id="seat_2" class="themeable" x="59" y="13" width="44" height="44" rx="5" fill="#D8D2C7"/>
+<rect id="seat_3" class="themeable" x="105" y="13" width="44" height="44" rx="5" fill="#D8D2C7"/>
+<rect id="seat_4" class="themeable" x="13" y="59" width="44" height="44" rx="5" fill="#D8D2C7"/>
+<rect id="backrest" class="themeable-2" x="0" y="0" width="160" height="11" rx="2.7" fill="#B3AC9E"/>
+<rect id="backrest_2" class="themeable-2" x="0" y="0" width="11" height="112" rx="2.7" fill="#B3AC9E"/>
+<rect id="armrest" class="themeable-2" x="152" y="11" width="8" height="46" rx="2.7" fill="#B3AC9E"/>
+<rect id="armrest_2" class="themeable-2" x="11" y="104" width="46" height="8" rx="2.7" fill="#B3AC9E"/>
+</g>
+</svg>

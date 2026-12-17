@@ -1,0 +1,7 @@
+<svg width="80" height="16" viewBox="0 0 80 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="tvDisplay">
+<rect id="mount" class="themeable-2" x="30" y="9" width="20" height="7" rx="2" fill="#B3AC9E"/>
+<rect id="screen" class="neutral" x="1" y="1" width="78" height="9" rx="2" fill="#8A8578"/>
+<rect id="glass" class="accent-screen" x="4" y="3" width="72" height="5" rx="1.5" fill="#625D52"/>
+</g>
+</svg>

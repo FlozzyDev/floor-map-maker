@@ -1,0 +1,18 @@
+<svg width="64" height="32" viewBox="0 0 64 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="parcelLocker">
+<rect id="frame" class="themeable-2" x="0" y="0" width="64" height="32" rx="3" fill="#B3AC9E"/>
+<rect class="themeable" x="3" y="3" width="24" height="12" rx="1" fill="#D8D2C7"/>
+<rect class="themeable" x="3" y="17" width="24" height="12" rx="1" fill="#D8D2C7"/>
+<rect class="themeable" x="30" y="3" width="12" height="12" rx="1" fill="#D8D2C7"/>
+<rect class="themeable" x="43" y="3" width="12" height="12" rx="1" fill="#D8D2C7"/>
+<rect class="themeable" x="30" y="17" width="12" height="12" rx="1" fill="#D8D2C7"/>
+<rect class="themeable" x="43" y="17" width="12" height="12" rx="1" fill="#D8D2C7"/>
+<rect id="screen" class="accent-screen" x="57" y="3" width="4" height="26" rx="1" fill="#625D52"/>
+<circle class="neutral" cx="23" cy="9" r="1" fill="#8A8578"/>
+<circle class="neutral" cx="23" cy="23" r="1" fill="#8A8578"/>
+<circle class="neutral" cx="38" cy="9" r="1" fill="#8A8578"/>
+<circle class="neutral" cx="51" cy="9" r="1" fill="#8A8578"/>
+<circle class="neutral" cx="38" cy="23" r="1" fill="#8A8578"/>
+<circle class="neutral" cx="51" cy="23" r="1" fill="#8A8578"/>
+</g>
+</svg>

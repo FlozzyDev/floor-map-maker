@@ -1,0 +1,8 @@
+<svg width="128" height="96" viewBox="0 0 128 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="counterL">
+<rect id="baseTop" class="themeable-2" x="0" y="0" width="128" height="32" rx="3" fill="#B3AC9E"/>
+<rect id="baseSide" class="themeable-2" x="0" y="0" width="32" height="96" rx="3" fill="#B3AC9E"/>
+<rect id="topBar" class="themeable" x="3" y="3" width="122" height="26" rx="2" fill="#D8D2C7"/>
+<rect id="topSide" class="themeable" x="3" y="3" width="26" height="90" rx="2" fill="#D8D2C7"/>
+</g>
+</svg>

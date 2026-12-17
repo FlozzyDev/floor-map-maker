@@ -1,0 +1,13 @@
+<svg width="72" height="32" viewBox="0 0 72 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="recyclingStation">
+<rect class="themeable" x="1" y="8" width="22" height="23" rx="3" fill="#D8D2C7"/>
+<rect class="themeable" x="25" y="8" width="22" height="23" rx="3" fill="#D8D2C7"/>
+<rect class="themeable" x="49" y="8" width="22" height="23" rx="3" fill="#D8D2C7"/>
+<rect class="accent-fixed" x="1" y="2" width="22" height="8" rx="2" fill="#5E9088"/>
+<rect class="neutral" x="25" y="2" width="22" height="8" rx="2" fill="#8A8578"/>
+<rect class="neutral" x="49" y="2" width="22" height="8" rx="2" fill="#8A8578"/>
+<line class="neutral" x1="6" y1="6" x2="18" y2="6" stroke="#8A8578" stroke-width="1.5"/>
+<line class="neutral" x1="30" y1="6" x2="42" y2="6" stroke="#EDEAE3" stroke-width="1.5"/>
+<line class="neutral" x1="54" y1="6" x2="66" y2="6" stroke="#EDEAE3" stroke-width="1.5"/>
+</g>
+</svg>

@@ -1,0 +1,6 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="beanBag">
+<path id="bag" class="themeable" d="M24 4C34 4 44 10 44 26C44 39 35 45 24 45C13 45 4 39 4 26C4 10 14 4 24 4Z" fill="#D8D2C7"/>
+<ellipse id="cushion" class="neutral" cx="24" cy="21" rx="14" ry="11" fill="#EDEAE3"/>
+</g>
+</svg>

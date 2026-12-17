@@ -1,0 +1,7 @@
+<svg width="96" height="48" viewBox="0 0 96 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="counterIsland">
+<rect id="base" class="themeable-2" x="0" y="0" width="96" height="48" rx="4" fill="#B3AC9E"/>
+<rect id="top" class="themeable" x="3" y="3" width="90" height="42" rx="3" fill="#D8D2C7"/>
+<line id="grain" class="neutral" x1="16" y1="24" x2="80" y2="24" stroke="#8A8578" stroke-width="1.5"/>
+</g>
+</svg>

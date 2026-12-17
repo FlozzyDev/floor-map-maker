@@ -1,0 +1,10 @@
+<svg width="72" height="108" viewBox="0 0 72 108" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="deep">
+<rect class="neutral" x="27" y="58" width="26" height="20" rx="6" fill="#8A8578" transform="rotate(45 40 68)"/>
+<path id="baseVisual" class="themeable-2" d="M4 14H28V82H68V106H4Z" fill="#B3AC9E" stroke="#8A8578" stroke-width="1.5" stroke-linejoin="round"/>
+<line class="neutral" x1="0" y1="108" x2="72" y2="108" stroke="#8A8578" stroke-width="4"/>
+<line class="neutral" x1="0" y1="8" x2="0" y2="108" stroke="#8A8578" stroke-width="4"/>
+<line class="neutral" x1="72" y1="8" x2="72" y2="108" stroke="#8A8578" stroke-width="4"/>
+<circle id="portrait" cx="40" cy="68" r="11" fill="none"/>
+</g>
+</svg>

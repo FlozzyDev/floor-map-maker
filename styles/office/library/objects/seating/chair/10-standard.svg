@@ -1,0 +1,7 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="chair">
+<rect id="seat" class="themeable" x="5" y="4" width="38" height="40" rx="3" fill="#D8D2C7"/>
+<path id="backrest" class="themeable-2-stroke" d="M3 26.7059V5.05882C3 3.36948 4.36948 2 6.05882 2H41.9412C43.6305 2 45 3.36948 45 5.05882V26.7059" stroke="#B3AC9E" stroke-width="2"/>
+<line id="seam" class="neutral" x1="10" y1="14" x2="38" y2="14" stroke="#8A8578" stroke-width="1.5"/>
+</g>
+</svg>

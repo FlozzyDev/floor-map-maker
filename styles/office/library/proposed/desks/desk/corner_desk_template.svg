@@ -1,0 +1,7 @@
+<svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="corner">
+<rect class="neutral" x="20" y="23" width="26" height="20" rx="6" fill="#8A8578" transform="rotate(-45 33 33)"/>
+<path id="baseVisual" class="themeable-2" d="M47 0.75H76.25Q79.25 0.75 79.25 3.75V76.25Q79.25 79.25 76.25 79.25H3.75Q0.75 79.25 0.75 76.25V47Q0.75 44 3.75 44H41Q44 44 44 41V3.75Q44 0.75 47 0.75Z" fill="#B3AC9E" stroke="#8A8578" stroke-width="1.5"/>
+<circle id="portrait" cx="31" cy="31" r="11" fill="none"/>
+</g>
+</svg>

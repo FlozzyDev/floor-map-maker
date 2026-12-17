@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="preview-token" content="{{token}}">
+<title>Map preview</title>
+<link rel="stylesheet" href="/preview.css">
+</head>
+<body>
+<div class="page">
+  <main class="sheet">
+    <header class="masthead">
+      <div>
+        <p class="label">Floor map preview</p>
+        <h1 id="name">&nbsp;</h1>
+      </div>
+      <div class="facts" aria-label="What is on the map">
+        <p class="figure"><span id="seats">&nbsp;</span><span class="label">seats</span></p>
+        <dl id="counts" class="counts"></dl>
+      </div>
+    </header>
+
+    <section class="stage-block" aria-label="The map">
+      <div class="tools">
+        <div class="group" role="group" aria-label="What dragging does">
+          <button type="button" id="mode-select" class="chip" aria-pressed="true">Mark an area</button>
+          <button type="button" id="mode-move" class="chip" aria-pressed="false">Move the map</button>
+        </div>
+        <label class="blend">Map<input type="range" id="blend" min="0" max="100" value="100" aria-label="Show the picture under the map">Picture</label>
+        <div class="group">
+          <button type="button" id="fit" class="chip">Fit</button>
+          <button type="button" id="undo" class="chip" disabled>Undo</button>
+        </div>
+      </div>
+      <div id="stage" class="stage" tabindex="0" aria-label="Map. Drag to mark an area; scroll to zoom.">
+        <div id="canvas" class="canvas">
+          <img id="picture" alt="">
+          <div id="drawing"></div>
+          <svg id="marks" xmlns="http://www.w3.org/2000/svg"></svg>
+        </div>
+      </div>
+      <div class="saved">
+        <p class="hint" id="saved"></p>
+        <div class="group" id="downloads" aria-label="Download the map"></div>
+      </div>
+      <p class="hint" id="hint"></p>
+    </section>
+
+  </main>
+
+  <aside class="terminal" aria-label="Ask Claude Code for a change">
+    <header>
+      <span>claude code</span><span id="session">idle</span>
+    </header>
+    <div id="log" class="log" role="log" aria-live="polite"></div>
+    <div id="marked" class="marked" hidden>
+      <span id="marked-text"></span>
+      <button type="button" id="clear">clear</button>
+    </div>
+    <form id="ask">
+      <span class="prompt" aria-hidden="true">&gt;</span>
+      <textarea id="text" rows="2" placeholder="say what to change" aria-label="What to change" maxlength="4000"></textarea>
+      <button type="submit" id="send">send</button>
+      <button type="button" id="stop" hidden>stop</button>
+    </form>
+  </aside>
+
+  <section class="ledger" id="missing-block" hidden>
+    <h2>Not on the map</h2>
+    <p class="note">Things on the picture the map leaves out or guesses at, as the plan lists them.</p>
+    <ol id="missing"></ol>
+  </section>
+</div>
+<script src="/preview.js"></script>
+</body>
+</html>

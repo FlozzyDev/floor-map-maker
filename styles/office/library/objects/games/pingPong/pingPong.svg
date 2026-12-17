@@ -1,0 +1,13 @@
+<svg width="176" height="96" viewBox="0 0 176 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="pingPong">
+<rect id="top" class="accent-water" x="4" y="4" width="168" height="88" rx="5" fill="#6E9BB5"/>
+<rect id="boundary" class="accent-white" x="11" y="11" width="154" height="74" rx="2" stroke="#FAF8F2" stroke-width="1.5"/>
+<line id="centerLine" class="accent-white" x1="11" y1="48" x2="165" y2="48" stroke="#FAF8F2" stroke-width="1.5"/>
+<rect id="net" class="accent-white" x="85.5" y="0" width="5" height="96" rx="2.5" fill="#FAF8F2"/>
+<circle class="accent-multi" cx="44" cy="70" r="7" fill="#A9584C"/>
+<rect class="themeable-2" x="40.5" y="77" width="7" height="12" rx="3.5" fill="#B3AC9E"/>
+<circle class="accent-multi" cx="132" cy="26" r="7" fill="#C08256"/>
+<rect class="themeable-2" x="128.5" y="7" width="7" height="12" rx="3.5" fill="#B3AC9E"/>
+<circle id="ball" class="accent-white" cx="64" cy="36" r="3" fill="#FAF8F2"/>
+</g>
+</svg>

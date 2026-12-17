@@ -1,0 +1,7 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="square">
+<rect class="themeable-2" x="1" y="1" width="30" height="30" rx="4" fill="#B3AC9E"/>
+<rect class="themeable" x="4" y="4" width="24" height="24" rx="3" fill="#D8D2C7"/>
+<rect class="neutral" x="10" y="10" width="12" height="12" rx="2" stroke="#8A8578" stroke-width="1.5"/>
+</g>
+</svg>

@@ -1,0 +1,12 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect class="icon-bg" x="1.5" y="1.5" width="45" height="45" rx="8" fill="#FFFFFF" stroke="#E5E0D5" stroke-width="1"/>
+<g id="iconStairs">
+<g id="icon">
+<g id="body">
+<path id="stair" d="M6.23047 28.5576H17.4424V39.7695C17.4422 40.6933 16.6933 41.4422 15.7695 41.4424H6.23047C5.30669 41.4422 4.55778 40.6933 4.55762 39.7695V30.2305C4.55778 29.3067 5.30669 28.5578 6.23047 28.5576Z" fill="#8A8578" stroke="#8A8578" stroke-width="1.11538" class="tint tint-stroke"/>
+<path id="stair_2" d="M19.2305 19.5576H30.4424V30.7695C30.4422 31.6933 29.6933 32.4422 28.7695 32.4424H17.5576V21.2305C17.5578 20.3067 18.3067 19.5578 19.2305 19.5576Z" fill="#8A8578" stroke="#8A8578" stroke-width="1.11538" class="tint tint-stroke"/>
+<path id="stair_3" d="M32.2305 10.5576H43.4424V21.7695C43.4422 22.6933 42.6933 23.4422 41.7695 23.4424H30.5576V12.2305C30.5578 11.3067 31.3067 10.5578 32.2305 10.5576Z" fill="#8A8578" stroke="#8A8578" stroke-width="1.11538" class="tint tint-stroke"/>
+</g>
+</g>
+</g>
+</svg>

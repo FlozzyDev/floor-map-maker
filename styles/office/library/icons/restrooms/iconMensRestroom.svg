@@ -1,0 +1,5 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect class="icon-bg" x="1.5" y="1.5" width="45" height="45" rx="8" fill="#FFFFFF" stroke="#E5E0D5" stroke-width="1"/>
+<path d="M20.1765 41V27.7647H17V18.0588C17 17.0882 17.4147 16.2574 18.2441 15.5662C19.0735 14.875 20.0706 14.5294 21.2353 14.5294H27.5882C28.7529 14.5294 29.75 14.875 30.5794 15.5662C31.4088 16.2574 31.8235 17.0882 31.8235 18.0588V27.7647H28.6471V41H20.1765Z" fill="#8A8578" class="tint"/>
+<rect x="20.7059" y="5.52941" width="7.41177" height="7.41177" rx="1.58824" fill="#8A8578" class="tint"/>
+</svg>

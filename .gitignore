@@ -1,0 +1,16 @@
+# your own maps
+maps/
+local.env
+.venv/
+__pycache__/
+*.pyc
+
+# made by ./map build and ./map check; the examples keep plan.json, the picture, map.json and map.png
+examples/*/background.png
+examples/*/check.png
+examples/*/compare.png
+examples/*/map.html
+examples/*/work/
+tests/fixtures/**/background.png
+tests/fixtures/**/map.json
+tests/fixtures/**/map.html

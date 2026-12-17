@@ -1,0 +1,7 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="armlessChair">
+<rect id="seat" class="themeable" x="6" y="11.8125" width="36" height="33" rx="4.125" fill="#D8D2C7"/>
+<rect id="backrest" class="themeable-2" x="6" y="1.5" width="36" height="9" rx="2.0625" fill="#B3AC9E"/>
+<line id="seam" class="neutral" x1="12" y1="20" x2="36" y2="20" stroke="#8A8578" stroke-width="1.5"/>
+</g>
+</svg>

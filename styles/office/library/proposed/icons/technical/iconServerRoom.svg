@@ -1,0 +1,6 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect class="icon-bg" x="1.5" y="1.5" width="45" height="45" rx="8" fill="#FFFFFF" stroke="#E5E0D5" stroke-width="1"/>
+<path class="tint" fill-rule="evenodd" clip-rule="evenodd" d="M12 10H36Q38 10 38 12V16Q38 18 36 18H12Q10 18 10 16V12Q10 10 12 10ZM14 13H17V15H14ZM20 13H23V15H20Z" fill="#8A8578"/>
+<path class="tint" fill-rule="evenodd" clip-rule="evenodd" d="M12 20H36Q38 20 38 22V26Q38 28 36 28H12Q10 28 10 26V22Q10 20 12 20ZM14 23H17V25H14ZM20 23H23V25H20Z" fill="#8A8578"/>
+<path class="tint" fill-rule="evenodd" clip-rule="evenodd" d="M12 30H36Q38 30 38 32V36Q38 38 36 38H12Q10 38 10 36V32Q10 30 12 30ZM14 33H17V35H14ZM20 33H23V35H20Z" fill="#8A8578"/>
+</svg>

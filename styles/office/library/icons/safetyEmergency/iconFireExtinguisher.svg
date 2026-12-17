@@ -1,0 +1,12 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect class="icon-bg" x="1.5" y="1.5" width="45" height="45" rx="8" fill="#FFFFFF" stroke="#E5E0D5" stroke-width="1"/>
+<!-- Glyph: Lucide "fire-extinguisher" (ISC) — tinted via .tint-stroke on the group -->
+<g class="tint-stroke" stroke="#8A8578" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(6 6) scale(1.5)">
+<path d="M15 6.5V3a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1v3.5"/>
+<path d="M9 18h8"/>
+<path d="M18 3h-3"/>
+<path d="M11 3a6 6 0 0 0-6 6v11"/>
+<path d="M5 13h4"/>
+<path d="M17 10a4 4 0 0 0-8 0v10a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2Z"/>
+</g>
+</svg>

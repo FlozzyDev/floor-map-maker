@@ -1,0 +1,10 @@
+<svg width="72" height="60" viewBox="0 0 72 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="straight">
+<rect class="neutral" x="23" y="12" width="26" height="20" rx="6" fill="#8A8578" transform="rotate(0 36 22)"/>
+<rect id="baseVisual" class="themeable-2" x="4.75" y="30.75" width="62.5" height="24.5" rx="3" fill="#B3AC9E" stroke="#8A8578" stroke-width="1.5"/>
+<line class="neutral" x1="0" y1="60" x2="72" y2="60" stroke="#8A8578" stroke-width="4"/>
+<line class="neutral" x1="0" y1="8" x2="0" y2="60" stroke="#8A8578" stroke-width="4"/>
+<line class="neutral" x1="72" y1="8" x2="72" y2="60" stroke="#8A8578" stroke-width="4"/>
+<circle id="portrait" cx="36" cy="22" r="11" fill="none"/>
+</g>
+</svg>

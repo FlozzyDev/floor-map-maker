@@ -1,0 +1,11 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect class="icon-bg" x="1.5" y="1.5" width="45" height="45" rx="8" fill="#FFFFFF" stroke="#E5E0D5" stroke-width="1"/>
+<!-- Glyph: Lucide "accessibility" (ISC) — tinted via .tint-stroke on the group -->
+<g class="tint-stroke" stroke="#8A8578" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(6 6) scale(1.5)">
+<circle cx="16" cy="4" r="1"/>
+<path d="m18 19 1-7-6 1"/>
+<path d="m5 8 3-3 5.5 3-2.36 3.5"/>
+<path d="M4.24 14.5a5 5 0 0 0 6.88 6"/>
+<path d="M13.76 17.5a5 5 0 0 0-6.88-6"/>
+</g>
+</svg>

@@ -1,0 +1,10 @@
+<svg width="136" height="136" viewBox="0 0 136 136" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="slimCorner">
+<rect class="themeable-2" x="0" y="0" width="136" height="56" rx="6" fill="#B3AC9E"/>
+<rect class="themeable-2" x="0" y="0" width="56" height="136" rx="6" fill="#B3AC9E"/>
+<rect class="themeable" x="9" y="9" width="118" height="47" rx="3" fill="#D8D2C7"/>
+<rect class="themeable" x="9" y="9" width="47" height="118" rx="3" fill="#D8D2C7"/>
+<rect class="themeable-2" x="55.25" y="13" width="1.5" height="39" rx="0.75" fill="#B3AC9E"/>
+<rect class="themeable-2" x="13" y="55.25" width="39" height="1.5" rx="0.75" fill="#B3AC9E"/>
+</g>
+</svg>

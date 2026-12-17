@@ -1,0 +1,27 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g id="spot">
+    <!--
+      baseVisual is the grid footprint (2x2 cells). Not actually drawn by
+      the renderer for Spot templates (`hasBaseSprite: false` in DESK_LAYOUTS),
+      but the visual-loader requires this marker to define the grid/hit area.
+    -->
+    <rect id="baseVisual" x="0" y="0" width="32" height="32" rx="0" fill="none" stroke="none"/>
+    <!--
+      Portrait marker — defines where the avatar circle anchors. The actual
+      stroke + fill come from the runtime portrait-renderer (state-driven),
+      not from these attributes. Kept here so the marker is well-formed for
+      the loader's parsePortraitCircle pass.
+
+      INVARIANT: r=21 (matching standard_desk) so the rendered diameter is
+      exactly 42 px — every workspace variant's portrait MUST render at the
+      same on-canvas size. Formula:
+        renderedDiameter = 2 × r × (footprintW / baseRect.width)
+      For Spot: 2 × 21 × (32/32) = 42 px ✓
+      The circle visually extends beyond this 32×32 viewBox; that's fine
+      because Spot opts out of base-sprite rendering (hasBaseSprite: false
+      in DESK_LAYOUTS), so the SVG is never rasterized to a sprite — it
+      only feeds marker metadata to the runtime portrait-renderer.
+    -->
+    <circle id="portrait" cx="16" cy="16" r="21" fill="#FAFAFA" fill-opacity="0.4" stroke="#d6d3cc" stroke-width="2"/>
+  </g>
+</svg>

@@ -1,0 +1,7 @@
+<svg width="120" height="56" viewBox="0 0 120 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="couchSlimSmall">
+<rect id="frame" class="themeable-2" x="0" y="0" width="120" height="56" rx="6" fill="#B3AC9E"/>
+<rect id="seat" class="themeable" x="9" y="9" width="102" height="47" rx="3" fill="#D8D2C7"/>
+<rect id="seam" class="themeable-2" x="59.25" y="13" width="1.5" height="39" rx="0.75" fill="#B3AC9E"/>
+</g>
+</svg>

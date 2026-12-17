@@ -1,0 +1,8 @@
+<svg width="80" height="112" viewBox="0 0 80 112" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="squareTableChairs1">
+<rect id="backrest" class="themeable-2" x="22" y="3" width="36" height="5" rx="2.5" fill="#B3AC9E"/>
+<rect id="seat" class="themeable" x="22" y="9" width="36" height="34" rx="4" fill="#D8D2C7"/>
+<rect id="table" class="themeable" x="6" y="46" width="68" height="60" rx="5" fill="#D8D2C7"/>
+<line id="grain" class="neutral" x1="20" y1="76" x2="60" y2="76" stroke="#8A8578" stroke-width="1.5"/>
+</g>
+</svg>

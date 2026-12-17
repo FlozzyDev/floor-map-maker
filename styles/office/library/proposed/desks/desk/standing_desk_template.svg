@@ -1,0 +1,9 @@
+<svg width="80" height="56" viewBox="0 0 80 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="standing">
+<rect class="neutral" x="27.0" y="0" width="26" height="20" rx="6" fill="#8A8578" transform="rotate(0 40.0 10)"/>
+<rect id="baseVisual" class="themeable-2" x="0.75" y="12.75" width="78.5" height="42.5" rx="3" fill="#B3AC9E" stroke="#8A8578" stroke-width="1.5"/>
+<rect class="neutral" x="8" y="24" width="64" height="3" rx="1.5" fill="#8A8578"/>
+<rect class="neutral" x="8" y="45" width="64" height="3" rx="1.5" fill="#8A8578"/>
+<circle id="portrait" cx="40.0" cy="9" r="11" fill="none"/>
+</g>
+</svg>

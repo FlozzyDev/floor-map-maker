@@ -1,0 +1,9 @@
+<svg width="120" height="80" viewBox="0 0 120 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="couchSmall">
+<rect id="seat" class="themeable" x="12.5" y="13.0435" width="45" height="46.9565" rx="5" fill="#D8D2C7"/>
+<rect id="seat_2" class="themeable" x="62.5" y="13.0435" width="45" height="46.9565" rx="5" fill="#D8D2C7"/>
+<rect id="backrest" class="themeable-2" x="0" y="0" width="120" height="10.4348" rx="2.5" fill="#B3AC9E"/>
+<rect id="armrest" class="themeable-2" x="120" y="0" width="60" height="10" rx="2.5" transform="rotate(90 120 0)" fill="#B3AC9E"/>
+<rect id="armrest_2" class="themeable-2" x="10" y="0" width="60" height="10" rx="2.5" transform="rotate(90 10 0)" fill="#B3AC9E"/>
+</g>
+</svg>

@@ -1,0 +1,8 @@
+<svg width="112" height="112" viewBox="0 0 112 112" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="curved">
+<path class="themeable-2" d="M2 110A108 108 0 0 1 110 2V34A76 76 0 0 0 34 110Z" fill="#B3AC9E"/>
+<path class="themeable" d="M5 110A105 105 0 0 1 110 5V31A79 79 0 0 0 31 110Z" fill="#D8D2C7"/>
+<line class="neutral" x1="43.3" y1="71.5" x2="17.3" y2="56.5" stroke="#8A8578" stroke-width="1.5"/>
+<line class="neutral" x1="71.5" y1="43.3" x2="56.5" y2="17.3" stroke="#8A8578" stroke-width="1.5"/>
+</g>
+</svg>

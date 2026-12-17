@@ -1,0 +1,7 @@
+<svg width="64" height="56" viewBox="0 0 64 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="standard">
+<rect class="neutral" x="19.0" y="0" width="26" height="20" rx="6" fill="#8A8578" transform="rotate(0 32.0 10)"/>
+<rect id="baseVisual" class="themeable-2" x="0.75" y="12.75" width="62.5" height="42.5" rx="3" fill="#B3AC9E" stroke="#8A8578" stroke-width="1.5"/>
+<circle id="portrait" cx="32.0" cy="9" r="11" fill="none"/>
+</g>
+</svg>

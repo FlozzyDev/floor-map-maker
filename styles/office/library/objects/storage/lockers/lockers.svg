@@ -1,0 +1,17 @@
+<svg width="96" height="32" viewBox="0 0 96 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="lockers">
+<rect id="frame" class="themeable-2" x="0" y="0" width="96" height="32" rx="3" fill="#B3AC9E"/>
+<rect class="themeable" x="3" y="3" width="13" height="26" rx="1.5" fill="#D8D2C7"/>
+<rect class="themeable" x="19" y="3" width="13" height="26" rx="1.5" fill="#D8D2C7"/>
+<rect class="themeable" x="35" y="3" width="13" height="26" rx="1.5" fill="#D8D2C7"/>
+<rect class="themeable" x="51" y="3" width="13" height="26" rx="1.5" fill="#D8D2C7"/>
+<rect class="themeable" x="67" y="3" width="13" height="26" rx="1.5" fill="#D8D2C7"/>
+<rect class="themeable" x="83" y="3" width="10" height="26" rx="1.5" fill="#D8D2C7"/>
+<circle class="neutral" cx="13" cy="16" r="1.2" fill="#8A8578"/>
+<circle class="neutral" cx="29" cy="16" r="1.2" fill="#8A8578"/>
+<circle class="neutral" cx="45" cy="16" r="1.2" fill="#8A8578"/>
+<circle class="neutral" cx="61" cy="16" r="1.2" fill="#8A8578"/>
+<circle class="neutral" cx="77" cy="16" r="1.2" fill="#8A8578"/>
+<circle class="neutral" cx="91" cy="16" r="1.2" fill="#8A8578"/>
+</g>
+</svg>

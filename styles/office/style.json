@@ -1,0 +1,257 @@
+{
+ "name": "office",
+ "description": "The map style of the office booking app: its furniture library, colours and room rules. Maps built with it import into that app as they are.",
+ "format": "shell-map/1.0",
+ "library": "library/index.json",
+ "desk_template": "desk/wide",
+ "floor": "porcelain.cream",
+ "walls": {
+  "default": {
+   "exterior": 24,
+   "interior": 12
+  },
+  "limits": [
+   4,
+   64
+  ],
+  "color": "#CFC2AB"
+ },
+ "doors": {
+  "default": {
+   "small": 48,
+   "medium": 60,
+   "large": 72
+  },
+  "limits": [
+   20,
+   400
+  ],
+  "color": "#f59e0b",
+  "gap_color": "#FBF9F4"
+ },
+ "windows": {
+  "outer": "#5b7fa6",
+  "inner": "#b8d4e8"
+ },
+ "nodes": {
+  "single": 37,
+  "multi": 48,
+  "fill": "#DDE9DF",
+  "stroke": "#5C9069"
+ },
+ "seat_label": "D-{n:03d}",
+ "desks": {
+  "min_gap": 4,
+  "may_touch": [
+   "cubicle/",
+   "desk/wing"
+  ],
+  "touch_overlap": 3,
+  "touch_overlap_exempt": [
+   "desk/"
+  ]
+ },
+ "blocks": {
+  "family": "cubicle",
+  "kinds": {
+   "row": "single",
+   "pack": "single",
+   "wideRow": "wide",
+   "widePack": "wide",
+   "deepRow": "deep",
+   "straightRow": "straight",
+   "straightPack": "straight"
+  },
+  "pinwheel": "single"
+ },
+ "draw_first": [
+  "rug/"
+ ],
+ "zones": {
+  "room": {
+   "label": "Meeting Room",
+   "capacity": 2,
+   "color": "#5B8FA8",
+   "holds_furniture": false
+  },
+  "office": {
+   "label": "Office",
+   "capacity": 1,
+   "color": "#8B6BAE",
+   "holds_furniture": false
+  },
+  "aoi": {
+   "label": "Area of Interest",
+   "capacity": null,
+   "color": "#DAA14A",
+   "holds_furniture": true
+  }
+ },
+ "zone_color": "#5C9069",
+ "icons": {
+  "sizes": {
+   "item": 40,
+   "room": 64,
+   "large": 96
+  },
+  "large_zone": 640,
+  "item_icons": [
+   "printer",
+   "waterFountain",
+   "packagePickup",
+   "aed",
+   "fireExtinguisher",
+   "firstAid",
+   "evCharging",
+   "trash",
+   "lockers",
+   "accessible"
+  ]
+ },
+ "text": {
+  "font": "Nunito, sans-serif",
+  "color": "#2a2925",
+  "halo": "#FBF9F4"
+ },
+ "background": "#F5F4F0",
+ "stairs": {
+  "fill": "#EFEBE2",
+  "step": "#B3AC9E",
+  "rail": "#D8D2C7",
+  "arrow": "#6F6A5E"
+ },
+ "counters": {
+  "counter": [
+   "#D8D2C7",
+   "#B3AC9E"
+  ],
+  "cabinet": [
+   "#B3AC9E",
+   "#8A8578"
+  ],
+  "panel": [
+   "#8A8578",
+   "#8A8578"
+  ]
+ },
+ "floors": {
+  "planks": {
+   "oak": [
+    "#D9BC93",
+    "#D2B489",
+    "#DFC49E",
+    "#8A6F4D"
+   ],
+   "walnut": [
+    "#8A6A4F",
+    "#816248",
+    "#937257",
+    "#4A3826"
+   ],
+   "ash": [
+    "#D9CFC0",
+    "#D2C7B6",
+    "#E0D7C9",
+    "#9A8F7D"
+   ],
+   "honey": [
+    "#CFA76B",
+    "#C79E60",
+    "#D7B078",
+    "#8F6E3E"
+   ]
+  },
+  "carpetTiles": {
+   "sage": [
+    "#B7C5AD",
+    "#AEBDA3",
+    "#5C6B52"
+   ],
+   "warmGray": [
+    "#C8C3BA",
+    "#C0BBB1",
+    "#6E695F"
+   ],
+   "slateBlue": [
+    "#AEBDC9",
+    "#A4B4C1",
+    "#54636F"
+   ],
+   "sand": [
+    "#D6CBB8",
+    "#CEC2AD",
+    "#7C7159"
+   ]
+  },
+  "porcelain": {
+   "cream": [
+    "#E3DDD1",
+    "#DFD8CB",
+    "#E7E1D6",
+    "#C6BEAF"
+   ],
+   "greige": [
+    "#D6CFC4",
+    "#D1CABE",
+    "#DBD4C9",
+    "#ABA294"
+   ],
+   "lightGray": [
+    "#D6D6D2",
+    "#D1D1CC",
+    "#DBDBD7",
+    "#A6A6A1"
+   ],
+   "slate": [
+    "#A8ACA7",
+    "#A2A6A1",
+    "#AFB3AE",
+    "#787C77"
+   ]
+  }
+ },
+ "index": {
+  "space_types": {
+   "desk": "desk",
+   "cubicle": "desk",
+   "parkingSpace": "parkingSpace",
+   "spot": "spot"
+  },
+  "icon_categories": {
+   "accessNavigation": "Access & Navigation",
+   "healthWellness": "Health & Wellness",
+   "kitchenFood": "Kitchen & Food",
+   "officeEquipment": "Office Equipment",
+   "parkingTransport": "Parking & Transport",
+   "restrooms": "Restrooms",
+   "safetyEmergency": "Safety & Emergency",
+   "specialtyRooms": "Specialty Rooms",
+   "storage": "Storage",
+   "supportServices": "Support Services",
+   "support": "Support Services",
+   "technicalInfastructure": "Technical & Infrastructure",
+   "technical": "Technical & Infrastructure",
+   "verticalTransportation": "Vertical Transportation"
+  },
+  "family_names": {
+   "tv": "TV",
+   "squareTableChairs": "Square Table and Chairs",
+   "roundTableChairs": "Round Table and Chairs",
+   "rectTableChairs": "Rectangular Table and Chairs",
+   "ovalTableChairs": "Oval Table and Chairs",
+   "hexTableChairs": "Hexagon Table and Chairs"
+  },
+  "first": [
+   "desk/standard"
+  ],
+  "unthemed": [
+   "rug/large",
+   "rug/round",
+   "rug/runner",
+   "whiteboard/whiteboard",
+   "car/car",
+   "sink/sink",
+   "sink/double"
+  ]
+ }
+}

@@ -1,0 +1,7 @@
+<svg width="64" height="48" viewBox="0 0 64 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="coffeeTable">
+<rect id="frame" class="themeable-2" x="2" y="2" width="60" height="44" rx="6" fill="#B3AC9E"/>
+<rect id="top" class="themeable" x="6" y="6" width="52" height="36" rx="4" fill="#D8D2C7"/>
+<line id="grain" class="neutral" x1="16" y1="24" x2="48" y2="24" stroke="#8A8578" stroke-width="1.5"/>
+</g>
+</svg>

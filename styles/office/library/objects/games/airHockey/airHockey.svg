@@ -1,0 +1,15 @@
+<svg width="128" height="80" viewBox="0 0 128 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="airHockey">
+<rect id="body" class="themeable-2" x="0" y="0" width="128" height="80" rx="8" fill="#B3AC9E"/>
+<rect id="surface" class="accent-white" x="8" y="8" width="112" height="64" rx="4" fill="#FAF8F2"/>
+<line id="centerLine" class="accent-water" x1="64" y1="10" x2="64" y2="70" stroke="#6E9BB5" stroke-width="1.5"/>
+<circle id="centerCircle" class="accent-water" cx="64" cy="40" r="10" stroke="#6E9BB5" stroke-width="1.5"/>
+<rect id="goalLeft" class="accent-screen" x="8" y="30" width="3" height="20" rx="1.5" fill="#625D52"/>
+<rect id="goalRight" class="accent-screen" x="117" y="30" width="3" height="20" rx="1.5" fill="#625D52"/>
+<circle class="accent-multi" cx="32" cy="40" r="6" fill="#A9584C"/>
+<circle class="accent-white" cx="32" cy="40" r="2.5" fill="#FAF8F2"/>
+<circle class="accent-multi" cx="96" cy="40" r="6" fill="#6E86A6"/>
+<circle class="accent-white" cx="96" cy="40" r="2.5" fill="#FAF8F2"/>
+<circle id="puck" class="accent-screen" cx="56" cy="26" r="3.5" fill="#625D52"/>
+</g>
+</svg>

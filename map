@@ -1,0 +1,116 @@
+#!/usr/bin/env bash
+# Floor plan picture in, map file out. Run ./map with no arguments for the commands.
+. "$(dirname "$0")/tools/env.sh"
+
+usage() {
+  cat <<'EOF'
+./map new <name> <picture>          start maps/<name> from a floor plan picture
+./map grid <name> <step> [x1 y1 x2 y2]
+                                     the picture with a coordinate grid, in maps/<name>/work/
+./map build <name>                   check plan.json, write map.json, map.html and map.png
+./map check <name>                   check.png (a dot on every seat) and compare.png
+./map export <name> <format>         another file format, such as geojson
+./map preview <name> [port]          the map in a browser, with a chat that asks Claude Code for changes
+./map templates [space|object|icon]  every library piece with its size
+./map styles                         the styles in styles/
+./map library [style]                rebuild a style's index.json after adding art
+
+<name> is a folder in maps/, or a path with a slash (examples/fp_1).
+The style comes from plan.json, else MAP_STYLE, else "office".
+EOF
+}
+
+build() {
+  local dir="$1"
+  "$PYTHON" "$ROOT/tools/build_map.py" "$dir" || exit 1
+  "$PYTHON" "$ROOT/tools/render_map.py" "$dir" >/dev/null || exit 1
+  rm -f "$dir/map.png"
+  if ! find_browser; then
+    echo "map.json is written; map.png was not made." >&2
+    exit 1
+  fi
+  local size profile
+  size=$("$PYTHON" -c "import json,sys;w,h=json.load(open(sys.argv[1]))['size'];k=1600/max(w,h);print(f'{int(w*k)},{int(h*k)}')" "$dir/map.json")
+  profile="${TMPDIR:-${TMP:-/tmp}}/map-browser-$$"
+  timeout 90 "$BROWSER" --headless=new --disable-gpu --hide-scrollbars --allow-file-access-from-files \
+    --user-data-dir="$(native_path "$profile")" --window-size="$size" \
+    --screenshot="$(native_path "$dir/map.png")" "$(file_url "$dir/map.html")" >/dev/null 2>&1
+  rm -rf "$profile"
+  if [ ! -f "$dir/map.png" ]; then
+    echo "map.json is written; the browser did not write map.png ($BROWSER). Open map.html to look at the map." >&2
+    exit 1
+  fi
+  echo "wrote $dir/map.json and map.png"
+}
+
+command="$1"
+shift 2>/dev/null
+case "$command" in
+  new)
+    [ $# -eq 2 ] || { usage >&2; exit 1; }
+    case "$1" in ""|*[!A-Za-z0-9_-]*) echo "name: letters, digits, - and _ only" >&2; exit 1 ;; esac
+    [ -f "$2" ] || { echo "no such picture: $2" >&2; exit 1; }
+    dir="$ROOT/maps/$1"
+    [ -e "$dir" ] && { echo "maps/$1 already exists" >&2; exit 1; }
+    need_python
+    mkdir -p "$dir" && cp "$2" "$dir/" || exit 1
+    if ! "$PYTHON" "$ROOT/tools/new_plan.py" "$dir" "$(basename "$2")"; then rm -r "$dir"; exit 1; fi
+    echo "next: trace the picture into maps/$1/plan.json (see CLAUDE.md), then ./map build $1"
+    ;;
+  grid)
+    [ $# -eq 2 ] || [ $# -eq 6 ] || { usage >&2; exit 1; }
+    dir="$(map_dir "$1")"
+    need_python
+    [ -f "$dir/plan.json" ] || { echo "no plan: $dir/plan.json" >&2; exit 1; }
+    image=$("$PYTHON" -c "import json,os,sys;print(os.path.basename(json.load(open(sys.argv[1],encoding='utf-8'))['image']))" "$dir/plan.json") || exit 1
+    mkdir -p "$dir/work"
+    if [ $# -eq 6 ]; then out="$dir/work/grid-$3-$4-$5-$6.png"; else out="$dir/work/grid.png"; fi
+    shift
+    "$PYTHON" "$ROOT/tools/grid_view.py" "$dir/$image" "$out" "$@" >/dev/null && echo "wrote $out"
+    ;;
+  build)
+    [ $# -eq 1 ] || { usage >&2; exit 1; }
+    dir="$(map_dir "$1")"
+    need_python
+    [ -f "$dir/plan.json" ] || { echo "no plan: $dir/plan.json" >&2; exit 1; }
+    build "$dir"
+    ;;
+  check)
+    [ $# -eq 1 ] || { usage >&2; exit 1; }
+    dir="$(map_dir "$1")"
+    need_python
+    [ -f "$dir/map.json" ] || { echo "no map yet: ./map build $1" >&2; exit 1; }
+    "$PYTHON" "$ROOT/tools/check_map.py" "$dir"
+    ;;
+  export)
+    [ $# -eq 2 ] || { usage >&2; exit 1; }
+    need_python
+    "$PYTHON" "$ROOT/tools/export_map.py" "$(map_dir "$1")" "$2"
+    ;;
+  preview)
+    [ $# -eq 1 ] || [ $# -eq 2 ] || { usage >&2; exit 1; }
+    dir="$(map_dir "$1")"
+    need_python
+    [ -f "$dir/plan.json" ] || { echo "no plan: $dir/plan.json" >&2; exit 1; }
+    "$PYTHON" "$ROOT/tools/preview.py" "$@"
+    ;;
+  templates)
+    need_python
+    "$PYTHON" "$ROOT/tools/list_templates.py" "$@"
+    ;;
+  styles)
+    for f in "$ROOT"/styles/*/style.json; do basename "$(dirname "$f")"; done
+    ;;
+  library)
+    need_python
+    "$PYTHON" "$ROOT/tools/build_index.py" "$ROOT/styles/${1:-${MAP_STYLE:-office}}"
+    ;;
+  ""|help|-h|--help)
+    usage
+    ;;
+  *)
+    echo "unknown command: $command" >&2
+    usage >&2
+    exit 1
+    ;;
+esac

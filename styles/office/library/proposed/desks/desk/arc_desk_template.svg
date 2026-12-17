@@ -1,0 +1,7 @@
+<svg width="176" height="64" viewBox="0 0 176 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="arc">
+<rect class="neutral" x="75" y="4" width="26" height="20" rx="6" fill="#8A8578" transform="rotate(0 88 14)"/>
+<path class="themeable-2" d="M10 41.1A156 156 0 0 0 166 41.1L148 9.9A120 120 0 0 1 28 9.9Z" fill="#B3AC9E" stroke="#8A8578" stroke-width="1.5" stroke-linejoin="round" id="baseVisual"/>
+<circle id="portrait" cx="88" cy="12" r="11" fill="none"/>
+</g>
+</svg>

@@ -1,0 +1,11 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect class="icon-bg" x="1.5" y="1.5" width="45" height="45" rx="8" fill="#FFFFFF" stroke="#E5E0D5" stroke-width="1"/>
+<!-- Glyph: Lucide "door-open" (ISC) — an exit doorway, tinted via .tint-stroke on the group -->
+<g class="tint-stroke" stroke="#8A8578" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(6 6) scale(1.5)">
+<path d="M11 20H2"/>
+<path d="M11 4.562v16.157a1 1 0 0 0 1.242.97L19 20V5.562a2 2 0 0 0-1.515-1.94l-4-1A2 2 0 0 0 11 4.561z"/>
+<path d="M11 4H8a2 2 0 0 0-2 2v14"/>
+<path d="M14 12h.01"/>
+<path d="M22 20h-3"/>
+</g>
+</svg>

@@ -1,0 +1,21 @@
+<svg width="160" height="32" viewBox="0 0 160 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="planterRow">
+<rect class="themeable-2" x="0" y="0" width="160" height="32" rx="4" fill="#B3AC9E"/>
+<rect class="neutral" x="4" y="4" width="152" height="24" rx="3" fill="#8A8578"/>
+<circle class="accent-foliage" cx="15.0" cy="14.0" r="7" fill="#557B4E"/>
+<circle class="accent-foliage" cx="26.0" cy="18.0" r="7" fill="#557B4E"/>
+<circle class="accent-foliage" cx="20.0" cy="15.0" r="5" fill="#7BA06B"/>
+<circle class="accent-foliage" cx="45.0" cy="14.0" r="7" fill="#557B4E"/>
+<circle class="accent-foliage" cx="56.0" cy="18.0" r="7" fill="#557B4E"/>
+<circle class="accent-foliage" cx="50.0" cy="15.0" r="5" fill="#7BA06B"/>
+<circle class="accent-foliage" cx="75.0" cy="14.0" r="7" fill="#557B4E"/>
+<circle class="accent-foliage" cx="86.0" cy="18.0" r="7" fill="#557B4E"/>
+<circle class="accent-foliage" cx="80.0" cy="15.0" r="5" fill="#7BA06B"/>
+<circle class="accent-foliage" cx="105.0" cy="14.0" r="7" fill="#557B4E"/>
+<circle class="accent-foliage" cx="116.0" cy="18.0" r="7" fill="#557B4E"/>
+<circle class="accent-foliage" cx="110.0" cy="15.0" r="5" fill="#7BA06B"/>
+<circle class="accent-foliage" cx="135.0" cy="14.0" r="7" fill="#557B4E"/>
+<circle class="accent-foliage" cx="146.0" cy="18.0" r="7" fill="#557B4E"/>
+<circle class="accent-foliage" cx="140.0" cy="15.0" r="5" fill="#7BA06B"/>
+</g>
+</svg>

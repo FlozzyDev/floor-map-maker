@@ -1,0 +1,20 @@
+<svg width="240" height="160" viewBox="0 0 240 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="squareTableChairs7">
+<rect id="backrest" class="themeable-2" x="24" y="3" width="36" height="5" rx="2.5" fill="#B3AC9E"/>
+<rect id="seat" class="themeable" x="24" y="9" width="36" height="34" rx="4" fill="#D8D2C7"/>
+<rect id="backrest_2" class="themeable-2" x="76" y="3" width="36" height="5" rx="2.5" fill="#B3AC9E"/>
+<rect id="seat_2" class="themeable" x="76" y="9" width="36" height="34" rx="4" fill="#D8D2C7"/>
+<rect id="backrest_3" class="themeable-2" x="128" y="3" width="36" height="5" rx="2.5" fill="#B3AC9E"/>
+<rect id="seat_3" class="themeable" x="128" y="9" width="36" height="34" rx="4" fill="#D8D2C7"/>
+<rect id="backrest_4" class="themeable-2" x="180" y="3" width="36" height="5" rx="2.5" fill="#B3AC9E"/>
+<rect id="seat_4" class="themeable" x="180" y="9" width="36" height="34" rx="4" fill="#D8D2C7"/>
+<rect id="seat_5" class="themeable" x="50" y="117" width="36" height="34" rx="4" fill="#D8D2C7"/>
+<rect id="backrest_5" class="themeable-2" x="50" y="152" width="36" height="5" rx="2.5" fill="#B3AC9E"/>
+<rect id="seat_6" class="themeable" x="102" y="117" width="36" height="34" rx="4" fill="#D8D2C7"/>
+<rect id="backrest_6" class="themeable-2" x="102" y="152" width="36" height="5" rx="2.5" fill="#B3AC9E"/>
+<rect id="seat_7" class="themeable" x="154" y="117" width="36" height="34" rx="4" fill="#D8D2C7"/>
+<rect id="backrest_7" class="themeable-2" x="154" y="152" width="36" height="5" rx="2.5" fill="#B3AC9E"/>
+<rect id="table" class="themeable" x="6" y="50" width="228" height="60" rx="5" fill="#D8D2C7"/>
+<line id="grain" class="neutral" x1="20" y1="80" x2="220" y2="80" stroke="#8A8578" stroke-width="1.5"/>
+</g>
+</svg>

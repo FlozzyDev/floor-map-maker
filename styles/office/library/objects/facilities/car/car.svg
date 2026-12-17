@@ -1,0 +1,14 @@
+<svg width="56" height="112" viewBox="0 0 56 112" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="car">
+<rect id="body" class="neutral" x="6" y="2" width="44" height="108" rx="16" fill="#B3AC9E"/>
+<rect class="neutral" x="2" y="16" width="5" height="14" rx="2" fill="#8A8578"/>
+<rect class="neutral" x="49" y="16" width="5" height="14" rx="2" fill="#8A8578"/>
+<rect class="neutral" x="2" y="82" width="5" height="14" rx="2" fill="#8A8578"/>
+<rect class="neutral" x="49" y="82" width="5" height="14" rx="2" fill="#8A8578"/>
+<rect class="neutral" x="1" y="34" width="6" height="6" rx="2" fill="#8A8578"/>
+<rect class="neutral" x="49" y="34" width="6" height="6" rx="2" fill="#8A8578"/>
+<rect id="windshield" class="accent-screen" x="13" y="15" width="30" height="12" rx="4" fill="#625D52"/>
+<rect id="roof" class="accent-screen" x="15" y="31" width="26" height="30" rx="5" fill="#625D52"/>
+<rect id="rearWindow" class="accent-screen" x="13" y="65" width="30" height="12" rx="4" fill="#625D52"/>
+</g>
+</svg>

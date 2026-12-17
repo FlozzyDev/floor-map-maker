@@ -1,0 +1,7 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="coffeeTableRound">
+<circle id="frame" class="themeable-2" cx="32" cy="32" r="30" fill="#B3AC9E"/>
+<circle id="top" class="themeable" cx="32" cy="32" r="26" fill="#D8D2C7"/>
+<line id="grain" class="neutral" x1="20" y1="32" x2="44" y2="32" stroke="#8A8578" stroke-width="1.5"/>
+</g>
+</svg>

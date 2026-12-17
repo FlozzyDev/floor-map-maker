@@ -1,0 +1,883 @@
+{
+ "image": "fp_7.png",
+ "image_size": [
+  1553,
+  1006
+ ],
+ "desk_width": 88,
+ "desk_template": "desk/wide",
+ "expected_seats": 16,
+ "count_note": "4 pods of 4 desks, one chair each. Conference table (12), kitchen stools (4), round table (4), south-west table (4) and lounge seating are not work seats. No reception desk.",
+ "wall_thickness": {
+  "exterior": 26,
+  "interior": 10
+ },
+ "door_lengths": {
+  "small": 50,
+  "medium": 60,
+  "large": 70
+ },
+ "sizes": {},
+ "walls": [
+  {
+   "type": "exterior",
+   "points": [
+    [
+     47,
+     83
+    ],
+    [
+     1481,
+     83
+    ],
+    [
+     1481,
+     927
+    ],
+    [
+     47,
+     927
+    ],
+    [
+     47,
+     83
+    ]
+   ]
+  },
+  {
+   "type": "interior",
+   "points": [
+    [
+     592,
+     83
+    ],
+    [
+     592,
+     362
+    ]
+   ]
+  },
+  {
+   "type": "interior",
+   "points": [
+    [
+     47,
+     362
+    ],
+    [
+     592,
+     362
+    ]
+   ]
+  },
+  {
+   "type": "interior",
+   "points": [
+    [
+     592,
+     362
+    ],
+    [
+     1255,
+     362
+    ]
+   ]
+  },
+  {
+   "type": "interior",
+   "points": [
+    [
+     1277,
+     83
+    ],
+    [
+     1277,
+     310
+    ]
+   ]
+  },
+  {
+   "type": "interior",
+   "points": [
+    [
+     1277,
+     275
+    ],
+    [
+     1481,
+     275
+    ]
+   ]
+  },
+  {
+   "type": "interior",
+   "points": [
+    [
+     1377,
+     83
+    ],
+    [
+     1377,
+     275
+    ]
+   ]
+  },
+  {
+   "type": "interior",
+   "points": [
+    [
+     1377,
+     205
+    ],
+    [
+     1428,
+     205
+    ]
+   ]
+  },
+  {
+   "type": "interior",
+   "points": [
+    [
+     1372,
+     275
+    ],
+    [
+     1372,
+     385
+    ]
+   ]
+  },
+  {
+   "type": "interior",
+   "points": [
+    [
+     1365,
+     385
+    ],
+    [
+     1481,
+     385
+    ]
+   ]
+  },
+  {
+   "type": "interior",
+   "points": [
+    [
+     1365,
+     385
+    ],
+    [
+     1365,
+     452
+    ]
+   ]
+  },
+  {
+   "type": "interior",
+   "points": [
+    [
+     1255,
+     927
+    ],
+    [
+     1255,
+     452
+    ],
+    [
+     1481,
+     452
+    ]
+   ]
+  }
+ ],
+ "doors": [
+  {
+   "at": [
+    535,
+    362
+   ],
+   "size": "large"
+  },
+  {
+   "at": [
+    645,
+    362
+   ],
+   "size": "large"
+  },
+  {
+   "at": [
+    1330,
+    275
+   ]
+  },
+  {
+   "at": [
+    1377,
+    178
+   ],
+   "size": "small"
+  },
+  {
+   "at": [
+    1372,
+    345
+   ],
+   "size": "small"
+  },
+  {
+   "at": [
+    1365,
+    418
+   ],
+   "size": "small"
+  },
+  {
+   "at": [
+    1298,
+    452
+   ]
+  },
+  {
+   "at": [
+    1255,
+    850
+   ],
+   "size": "large"
+  },
+  {
+   "at": [
+    767,
+    927
+   ],
+   "size": "large",
+   "double": true
+  }
+ ],
+ "windows": [
+  [
+   [
+    165,
+    83
+   ],
+   [
+    318,
+    83
+   ]
+  ],
+  [
+   [
+    445,
+    83
+   ],
+   [
+    530,
+    83
+   ]
+  ],
+  [
+   [
+    707,
+    83
+   ],
+   [
+    855,
+    83
+   ]
+  ],
+  [
+   [
+    1150,
+    83
+   ],
+   [
+    1243,
+    83
+   ]
+  ],
+  [
+   [
+    1407,
+    83
+   ],
+   [
+    1455,
+    83
+   ]
+  ],
+  [
+   [
+    183,
+    927
+   ],
+   [
+    293,
+    927
+   ]
+  ],
+  [
+   [
+    437,
+    927
+   ],
+   [
+    557,
+    927
+   ]
+  ],
+  [
+   [
+    975,
+    927
+   ],
+   [
+    1097,
+    927
+   ]
+  ],
+  [
+   [
+    1282,
+    927
+   ],
+   [
+    1358,
+    927
+   ]
+  ],
+  [
+   [
+    47,
+    410
+   ],
+   [
+    47,
+    572
+   ]
+  ]
+ ],
+ "rooms": [
+  {
+   "name": "Conference Room",
+   "category": "room",
+   "capacity": 12,
+   "rect": [
+    47,
+    83,
+    592,
+    362
+   ]
+  },
+  {
+   "name": "Kitchen",
+   "category": "aoi",
+   "rect": [
+    592,
+    83,
+    1277,
+    362
+   ],
+   "label_at": [
+    1020,
+    320
+   ],
+   "label_scale": 0.6
+  },
+  {
+   "name": "Server Room",
+   "category": "aoi",
+   "rect": [
+    1255,
+    452,
+    1481,
+    927
+   ]
+  }
+ ],
+ "counters": [
+  {
+   "rect": [
+    690,
+    90,
+    1190,
+    140
+   ]
+  },
+  {
+   "rect": [
+    1228,
+    90,
+    1270,
+    245
+   ],
+   "kind": "cabinet"
+  },
+  {
+   "rect": [
+    1200,
+    452,
+    1248,
+    825
+   ],
+   "kind": "cabinet"
+  },
+  {
+   "rect": [
+    55,
+    740,
+    97,
+    912
+   ],
+   "kind": "cabinet"
+  },
+  {
+   "rect": [
+    358,
+    857,
+    410,
+    920
+   ],
+   "kind": "cabinet"
+  },
+  {
+   "rect": [
+    665,
+    855,
+    690,
+    920
+   ],
+   "kind": "cabinet"
+  },
+  {
+   "rect": [
+    843,
+    855,
+    868,
+    920
+   ],
+   "kind": "cabinet"
+  }
+ ],
+ "stairs": [],
+ "openings": [],
+ "fillers": [
+  {
+   "rect": [
+    1452,
+    390,
+    1481,
+    452
+   ]
+  },
+  {
+   "rect": [
+    1277,
+    275,
+    1300,
+    310
+   ]
+  }
+ ],
+ "desk_blocks": [],
+ "desks": [
+  {
+   "template": "desk/wide",
+   "at": [
+    579,
+    478
+   ],
+   "rotation": 0
+  },
+  {
+   "template": "desk/wide",
+   "at": [
+    579,
+    546
+   ],
+   "rotation": 180
+  },
+  {
+   "template": "desk/wide",
+   "at": [
+    673,
+    478
+   ],
+   "rotation": 0
+  },
+  {
+   "template": "desk/wide",
+   "at": [
+    673,
+    546
+   ],
+   "rotation": 180
+  },
+  {
+   "template": "desk/wide",
+   "at": [
+    893,
+    478
+   ],
+   "rotation": 0
+  },
+  {
+   "template": "desk/wide",
+   "at": [
+    893,
+    546
+   ],
+   "rotation": 180
+  },
+  {
+   "template": "desk/wide",
+   "at": [
+    987,
+    478
+   ],
+   "rotation": 0
+  },
+  {
+   "template": "desk/wide",
+   "at": [
+    987,
+    546
+   ],
+   "rotation": 180
+  },
+  {
+   "template": "desk/wide",
+   "at": [
+    579,
+    677
+   ],
+   "rotation": 0
+  },
+  {
+   "template": "desk/wide",
+   "at": [
+    579,
+    745
+   ],
+   "rotation": 180
+  },
+  {
+   "template": "desk/wide",
+   "at": [
+    673,
+    677
+   ],
+   "rotation": 0
+  },
+  {
+   "template": "desk/wide",
+   "at": [
+    673,
+    745
+   ],
+   "rotation": 180
+  },
+  {
+   "template": "desk/wide",
+   "at": [
+    893,
+    677
+   ],
+   "rotation": 0
+  },
+  {
+   "template": "desk/wide",
+   "at": [
+    893,
+    745
+   ],
+   "rotation": 180
+  },
+  {
+   "template": "desk/wide",
+   "at": [
+    987,
+    677
+   ],
+   "rotation": 0
+  },
+  {
+   "template": "desk/wide",
+   "at": [
+    987,
+    745
+   ],
+   "rotation": 180
+  }
+ ],
+ "objects": [
+  {
+   "template": "sink/double",
+   "at": [
+    988,
+    118
+   ],
+   "width": 100
+  },
+  {
+   "template": "counterTable/stools-04",
+   "at": [
+    846,
+    240
+   ],
+   "width": 215
+  },
+  {
+   "template": "roundTableChairs/slim-04",
+   "at": [
+    1113,
+    255
+   ],
+   "rotation": 45,
+   "width": 92
+  },
+  {
+   "template": "pottedPlant/small",
+   "at": [
+    1262,
+    292
+   ],
+   "width": 22
+  },
+  {
+   "template": "pottedPlant/planterRow",
+   "at": [
+    160,
+    393
+   ],
+   "width": 170
+  },
+  {
+   "template": "pottedPlant/planterBox",
+   "at": [
+    300,
+    393
+   ],
+   "width": 60
+  },
+  {
+   "template": "pottedPlant/bush",
+   "at": [
+    418,
+    395
+   ],
+   "width": 36
+  },
+  {
+   "template": "rug/large",
+   "at": [
+    268,
+    580
+   ],
+   "width": 176
+  },
+  {
+   "template": "couch/slimSectional",
+   "at": [
+    286,
+    522
+   ],
+   "width": 217,
+   "flip": true
+  },
+  {
+   "template": "coffeeTable/round",
+   "at": [
+    265,
+    560
+   ],
+   "width": 66
+  },
+  {
+   "template": "couch/slimArm",
+   "at": [
+    215,
+    630
+   ],
+   "rotation": 200,
+   "width": 56
+  },
+  {
+   "template": "couch/slimArm",
+   "at": [
+    320,
+    630
+   ],
+   "rotation": 160,
+   "width": 56
+  },
+  {
+   "template": "chair/arm",
+   "at": [
+    106,
+    477
+   ],
+   "rotation": 135,
+   "width": 42
+  },
+  {
+   "template": "chair/arm",
+   "at": [
+    104,
+    648
+   ],
+   "rotation": 45,
+   "width": 42
+  },
+  {
+   "template": "bench/bench",
+   "at": [
+    86,
+    562
+   ],
+   "rotation": 90,
+   "width": 96
+  },
+  {
+   "template": "rectTableChairs/chairs-04",
+   "at": [
+    249,
+    816
+   ],
+   "width": 138
+  },
+  {
+   "template": "chair/comfy",
+   "at": [
+    382,
+    773
+   ],
+   "rotation": 60,
+   "width": 58
+  },
+  {
+   "template": "pottedPlant/fern",
+   "at": [
+    112,
+    866
+   ],
+   "width": 34
+  },
+  {
+   "template": "pottedPlant/small",
+   "at": [
+    80,
+    712
+   ],
+   "width": 24
+  },
+  {
+   "template": "pottedPlant/planterBox",
+   "at": [
+    607,
+    903
+   ],
+   "width": 46
+  }
+ ],
+ "icons": [
+  {
+   "template": "icon/restroom",
+   "name": "Restroom",
+   "at": [
+    1327,
+    165
+   ],
+   "size": "item"
+  },
+  {
+   "template": "icon/restroom",
+   "name": "Restroom",
+   "at": [
+    1430,
+    125
+   ],
+   "size": "item"
+  },
+  {
+   "template": "icon/restroom",
+   "name": "Restroom",
+   "at": [
+    1428,
+    320
+   ],
+   "size": "item"
+  },
+  {
+   "template": "icon/storage",
+   "name": "Closet",
+   "at": [
+    1418,
+    412
+   ],
+   "size": "item"
+  },
+  {
+   "template": "icon/serverRoom",
+   "name": "Server Room",
+   "at": [
+    1368,
+    690
+   ]
+  },
+  {
+   "template": "icon/kitchen",
+   "name": "Kitchen",
+   "at": [
+    1020,
+    190
+   ]
+  },
+  {
+   "template": "icon/mainEntrance",
+   "name": "Main Entrance",
+   "at": [
+    767,
+    830
+   ]
+  }
+ ],
+ "missing": [
+  {
+   "what": "two server racks, left out (server room stays empty)",
+   "at": [
+    1405,
+    680
+   ]
+  },
+  {
+   "what": "toilet and basins in the restrooms, left out by rule",
+   "at": [
+    1420,
+    200
+   ]
+  },
+  {
+   "what": "low partition at the south end of the window bench",
+   "at": [
+    115,
+    687
+   ]
+  },
+  {
+   "what": "square rug under the lounge; rug/large used, shorter than drawn",
+   "at": [
+    268,
+    580
+   ]
+  },
+  {
+   "what": "use of the small room south of the restrooms unknown, marked as a closet",
+   "at": [
+    1418,
+    418
+   ]
+  }
+ ]
+}

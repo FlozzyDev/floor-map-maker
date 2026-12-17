@@ -1,0 +1,13 @@
+<svg width="176" height="176" viewBox="0 0 176 176" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="couchCornerLarge">
+<rect id="seat" class="themeable" x="14" y="14" width="48" height="48" rx="5" fill="#D8D2C7"/>
+<rect id="seat_2" class="themeable" x="64" y="14" width="48" height="48" rx="5" fill="#D8D2C7"/>
+<rect id="seat_3" class="themeable" x="114" y="14" width="48" height="48" rx="5" fill="#D8D2C7"/>
+<rect id="seat_4" class="themeable" x="14" y="64" width="48" height="48" rx="5" fill="#D8D2C7"/>
+<rect id="seat_5" class="themeable" x="14" y="114" width="48" height="48" rx="5" fill="#D8D2C7"/>
+<rect id="backrest" class="themeable-2" x="0" y="0" width="176" height="11" rx="2.7" fill="#B3AC9E"/>
+<rect id="backrest_2" class="themeable-2" x="0" y="0" width="11" height="176" rx="2.7" fill="#B3AC9E"/>
+<rect id="armrest" class="themeable-2" x="168" y="11" width="8" height="51" rx="2.7" fill="#B3AC9E"/>
+<rect id="armrest_2" class="themeable-2" x="11" y="168" width="51" height="8" rx="2.7" fill="#B3AC9E"/>
+</g>
+</svg>

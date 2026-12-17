@@ -1,0 +1,9 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="printerStation">
+<rect id="body" class="themeable" x="4" y="4" width="40" height="40" rx="4" fill="#D8D2C7"/>
+<rect id="tray" class="themeable-2" x="10" y="30" width="28" height="10" rx="2" fill="#B3AC9E"/>
+<rect id="paper" class="accent-white" x="14" y="10" width="20" height="14" rx="1.5" fill="#FAF8F2"/>
+<line class="neutral" x1="18" y1="15" x2="30" y2="15" stroke="#B3AC9E" stroke-width="1.5"/>
+<line class="neutral" x1="18" y1="19" x2="30" y2="19" stroke="#B3AC9E" stroke-width="1.5"/>
+</g>
+</svg>

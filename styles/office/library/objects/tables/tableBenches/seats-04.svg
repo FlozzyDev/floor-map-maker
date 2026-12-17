@@ -1,0 +1,10 @@
+<svg width="128" height="80" viewBox="0 0 128 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="tableBenches4">
+<rect id="benchTop" class="themeable-2" x="16" y="0" width="96" height="16" rx="4" fill="#B3AC9E"/>
+<line class="neutral" x1="64" y1="3" x2="64" y2="13" stroke="#8A8578" stroke-width="1.5"/>
+<rect id="table" class="themeable" x="4" y="20" width="120" height="40" rx="5" fill="#D8D2C7"/>
+<line id="grain" class="neutral" x1="18" y1="40" x2="110" y2="40" stroke="#8A8578" stroke-width="1.5"/>
+<rect id="benchBottom" class="themeable-2" x="16" y="64" width="96" height="16" rx="4" fill="#B3AC9E"/>
+<line class="neutral" x1="64" y1="67" x2="64" y2="77" stroke="#8A8578" stroke-width="1.5"/>
+</g>
+</svg>

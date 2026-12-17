@@ -1,0 +1,9 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="04">
+<rect class="themeable-2" x="0" y="0" width="120" height="40" rx="6" fill="#B3AC9E"/>
+<rect class="themeable-2" x="0" y="0" width="40" height="120" rx="6" fill="#B3AC9E"/>
+<rect class="themeable" x="7" y="7" width="106" height="33" rx="3" fill="#D8D2C7"/>
+<rect class="themeable" x="7" y="7" width="33" height="106" rx="3" fill="#D8D2C7"/>
+<rect class="themeable themeable-2-stroke" x="52.75" y="52.75" width="62.5" height="62.5" rx="3" fill="#D8D2C7" stroke="#B3AC9E" stroke-width="1.5"/>
+</g>
+</svg>

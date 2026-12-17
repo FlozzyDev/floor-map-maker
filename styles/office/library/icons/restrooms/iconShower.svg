@@ -1,0 +1,18 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect class="icon-bg" x="1.5" y="1.5" width="45" height="45" rx="8" fill="#FFFFFF" stroke="#E5E0D5" stroke-width="1"/>
+<g id="iconShower">
+<g id="Icon">
+<path id="Icon_2" d="M15.5 24H32.5V22.3C32.5 19.9483 31.6712 17.9438 30.0138 16.2863C28.978 15.2505 26 10.4 26 10.4H24H22C22 10.4 19.022 15.2505 17.9862 16.2863C16.3287 17.9438 15.5 19.9483 15.5 22.3V24ZM18.135 21.45C18.3617 20.005 19.0204 18.7937 20.1112 17.8162C21.2021 16.8387 22.4983 16.35 24 16.35C25.5017 16.35 26.7979 16.8387 27.8888 17.8162C28.9796 18.7937 29.6383 20.005 29.865 21.45H18.135Z" fill="#8A8578" class="tint"/>
+<g id="gubes">
+<rect id="grube_1" x="16.4" y="25" width="3" height="3" rx="0.4" fill="#8A8578" class="tint"/>
+<rect id="grube_2" x="16.4" y="30" width="3" height="3" rx="0.4" fill="#8A8578" class="tint"/>
+<rect id="grube_2_2" x="20.4" y="27" width="3" height="3" rx="0.4" fill="#8A8578" class="tint"/>
+<rect id="grube_2_3" x="24.4" y="25" width="3" height="3" rx="0.4" fill="#8A8578" class="tint"/>
+<rect id="grube_3" x="20.4" y="32" width="3" height="3" rx="0.4" fill="#8A8578" class="tint"/>
+<rect id="grube_3_2" x="24.4" y="30" width="3" height="3" rx="0.4" fill="#8A8578" class="tint"/>
+<rect id="grube_3_3" x="28.4" y="27" width="3" height="3" rx="0.4" fill="#8A8578" class="tint"/>
+<rect id="grube_4" x="28.4" y="32" width="3" height="3" rx="0.4" fill="#8A8578" class="tint"/>
+</g>
+</g>
+</g>
+</svg>

@@ -1,0 +1,6 @@
+<svg width="144" height="96" viewBox="0 0 144 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="tableWavy">
+<path id="table" class="themeable" d="M16 48 Q12 18 44 14 Q72 22 100 14 Q132 18 128 48 Q132 78 100 82 Q72 74 44 82 Q12 78 16 48 Z" fill="#D8D2C7"/>
+<path id="grain" class="neutral" d="M46 48 Q72 40 98 48" fill="none" stroke="#8A8578" stroke-width="1.5" stroke-linecap="round"/>
+</g>
+</svg>

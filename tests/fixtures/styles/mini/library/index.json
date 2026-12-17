@@ -1,0 +1,55 @@
+[
+ {
+  "id": "pod/standard",
+  "kind": "space",
+  "category": "Pod",
+  "spaceType": "pod",
+  "family": "pod",
+  "variant": "standard",
+  "name": "Standard Pod",
+  "file": "library/desks/pod/standard_pod_template.svg",
+  "familyName": "Pod",
+  "order": 1,
+  "width": 60.0,
+  "height": 60.0,
+  "proposed": false,
+  "reservableOption": true,
+  "nodeAnchors": [
+   [
+    0.0,
+    -10.0
+   ]
+  ]
+ },
+ {
+  "id": "plant/plant",
+  "kind": "object",
+  "category": "Furniture",
+  "family": "plant",
+  "variant": "plant",
+  "name": "Plant (plant)",
+  "file": "library/objects/furniture/plant/plant.svg",
+  "familyName": "Plant",
+  "order": 1,
+  "themeable": true,
+  "width": 30.0,
+  "height": 30.0,
+  "proposed": false,
+  "reservableOption": true
+ },
+ {
+  "id": "icon/exit",
+  "kind": "icon",
+  "category": "Signs",
+  "family": "icon",
+  "variant": "Exit",
+  "name": "Exit",
+  "file": "library/icons/signs/iconExit.svg",
+  "familyName": "Icon",
+  "order": 1,
+  "width": 48.0,
+  "height": 48.0,
+  "proposed": false,
+  "reservableOption": false
+ }
+]

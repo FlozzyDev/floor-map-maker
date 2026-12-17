@@ -1,0 +1,10 @@
+<svg width="96" height="160" viewBox="0 0 96 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="roundTableChairs2">
+<rect id="backrest" class="themeable-2" x="30" y="3" width="36" height="5" rx="2.5" fill="#B3AC9E"/>
+<rect id="seat" class="themeable" x="30" y="9" width="36" height="34" rx="4" fill="#D8D2C7"/>
+<circle id="table" class="themeable" cx="48" cy="80" r="30" fill="#D8D2C7"/>
+<circle id="grain" class="neutral" cx="48" cy="80" r="20" stroke="#8A8578" stroke-width="1.5"/>
+<rect id="seat_2" class="themeable" x="30" y="117" width="36" height="34" rx="4" fill="#D8D2C7"/>
+<rect id="backrest_2" class="themeable-2" x="30" y="152" width="36" height="5" rx="2.5" fill="#B3AC9E"/>
+</g>
+</svg>

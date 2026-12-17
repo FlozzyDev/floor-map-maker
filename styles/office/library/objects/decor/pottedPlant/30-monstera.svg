@@ -1,0 +1,13 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="plantMonstera">
+<circle id="pot" class="themeable-2" cx="24" cy="24" r="21" fill="#B3AC9E"/>
+<circle id="soil" class="neutral" cx="24" cy="24" r="17" fill="#8A8578"/>
+<ellipse class="accent-foliage" cx="24" cy="13" rx="8" ry="11" fill="#557B4E"/>
+<ellipse class="accent-foliage" cx="14" cy="30" rx="8" ry="11" fill="#557B4E" transform="rotate(-50 14 30)"/>
+<ellipse class="accent-foliage" cx="34" cy="30" rx="8" ry="11" fill="#557B4E" transform="rotate(50 34 30)"/>
+<line class="accent-foliage" x1="24" y1="6" x2="24" y2="21" stroke="#7BA06B" stroke-width="1.5"/>
+<line class="accent-foliage" x1="8" y1="36" x2="19" y2="25" stroke="#7BA06B" stroke-width="1.5"/>
+<line class="accent-foliage" x1="40" y1="36" x2="29" y2="25" stroke="#7BA06B" stroke-width="1.5"/>
+<circle class="accent-foliage" cx="24" cy="26" r="3.5" fill="#7BA06B"/>
+</g>
+</svg>

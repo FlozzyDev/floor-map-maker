@@ -1,0 +1,5 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect class="icon-bg" x="1.5" y="1.5" width="45" height="45" rx="8" fill="#FFFFFF" stroke="#E5E0D5" stroke-width="1"/>
+<rect x="7" y="11" width="34" height="7" rx="2" fill="#8A8578" class="tint"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M11 17H37Q39 17 39 19V38Q39 40 37 40H11Q9 40 9 38V19Q9 17 11 17ZM23.2 19H24.8V38H23.2V19Z" fill="#8A8578" class="tint"/>
+</svg>

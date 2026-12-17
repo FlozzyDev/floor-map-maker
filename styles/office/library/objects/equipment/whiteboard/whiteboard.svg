@@ -1,0 +1,7 @@
+<svg width="96" height="16" viewBox="0 0 96 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="whiteboard">
+<rect id="tray" class="neutral" x="0" y="10" width="96" height="6" rx="2" fill="#8A8578"/>
+<rect id="board" class="accent-white" x="2" y="1" width="92" height="9" rx="2" fill="#FAF8F2"/>
+<rect id="marker" class="accent-fixed" x="40" y="12" width="10" height="2" rx="1" fill="#5C9069"/>
+</g>
+</svg>

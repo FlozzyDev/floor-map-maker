@@ -1,0 +1,15 @@
+<svg width="186" height="64" viewBox="0 0 186 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="10">
+<rect class="themeable-2" x="13" y="0" width="24" height="18" rx="5" fill="#B3AC9E" transform="rotate(0 25 9)"/>
+<rect class="themeable-2" x="13" y="46" width="24" height="18" rx="5" fill="#B3AC9E" transform="rotate(180 25 55)"/>
+<rect class="themeable-2" x="47" y="0" width="24" height="18" rx="5" fill="#B3AC9E" transform="rotate(0 59 9)"/>
+<rect class="themeable-2" x="47" y="46" width="24" height="18" rx="5" fill="#B3AC9E" transform="rotate(180 59 55)"/>
+<rect class="themeable-2" x="81" y="0" width="24" height="18" rx="5" fill="#B3AC9E" transform="rotate(0 93 9)"/>
+<rect class="themeable-2" x="81" y="46" width="24" height="18" rx="5" fill="#B3AC9E" transform="rotate(180 93 55)"/>
+<rect class="themeable-2" x="115" y="0" width="24" height="18" rx="5" fill="#B3AC9E" transform="rotate(0 127 9)"/>
+<rect class="themeable-2" x="115" y="46" width="24" height="18" rx="5" fill="#B3AC9E" transform="rotate(180 127 55)"/>
+<rect class="themeable-2" x="149" y="0" width="24" height="18" rx="5" fill="#B3AC9E" transform="rotate(0 161 9)"/>
+<rect class="themeable-2" x="149" y="46" width="24" height="18" rx="5" fill="#B3AC9E" transform="rotate(180 161 55)"/>
+<rect class="themeable themeable-2-stroke" x="0.75" y="10.75" width="184.5" height="42.5" rx="3" fill="#D8D2C7" stroke="#B3AC9E" stroke-width="1.5"/>
+</g>
+</svg>

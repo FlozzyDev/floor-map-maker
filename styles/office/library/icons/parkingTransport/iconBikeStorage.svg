@@ -1,0 +1,10 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect class="icon-bg" x="1.5" y="1.5" width="45" height="45" rx="8" fill="#FFFFFF" stroke="#E5E0D5" stroke-width="1"/>
+<!-- Glyph: Lucide "bike" (ISC) — tinted via .tint-stroke on the group -->
+<g class="tint-stroke" stroke="#8A8578" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(6 6) scale(1.5)">
+<circle cx="18.5" cy="17.5" r="3.5"/>
+<circle cx="5.5" cy="17.5" r="3.5"/>
+<circle cx="15" cy="5" r="1"/>
+<path d="M12 17.5V14l-3-3 4-3 2 3h2"/>
+</g>
+</svg>

@@ -1,0 +1,9 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="comfyChair">
+<rect id="seat" class="themeable" x="9" y="13.86" width="30" height="29.64" rx="3.57" fill="#D8D2C7"/>
+<rect id="backrest" class="themeable-2" x="1.5" y="4.5" width="45" height="7.8" rx="1.79" fill="#B3AC9E"/>
+<rect id="armrest" class="themeable-2" x="46.5" y="4.5" width="39" height="6" rx="2.09" transform="rotate(90 46.5 4.5)" fill="#B3AC9E"/>
+<rect id="armrest_2" class="themeable-2" x="7.5" y="4.5" width="39" height="6" rx="2.09" transform="rotate(90 7.5 4.5)" fill="#B3AC9E"/>
+<line id="seam" class="neutral" x1="14" y1="22" x2="34" y2="22" stroke="#8A8578" stroke-width="1.5"/>
+</g>
+</svg>

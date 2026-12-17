@@ -1,0 +1,10 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="vendingMachine">
+<rect id="cabinet" class="themeable" x="0" y="0" width="48" height="48" rx="5" fill="#D8D2C7"/>
+<rect id="window" class="accent-screen" x="6" y="5" width="26" height="30" rx="3" fill="#625D52"/>
+<circle class="accent-fixed" cx="13" cy="12" r="3.5" fill="#C08256"/>
+<circle class="accent-fixed" cx="25" cy="20" r="3.5" fill="#C6A24C"/>
+<circle class="accent-fixed" cx="13" cy="28" r="3.5" fill="#5E9088"/>
+<rect id="slot" class="neutral" x="6" y="40" width="26" height="5" rx="1.5" fill="#8A8578"/>
+</g>
+</svg>

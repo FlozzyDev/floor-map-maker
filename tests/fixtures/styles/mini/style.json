@@ -1,0 +1,109 @@
+{
+ "name": "mini",
+ "description": "A two-piece style for the tests.",
+ "format": "mini-map/1",
+ "library": "library/index.json",
+ "desk_template": "pod/standard",
+ "floor": "porcelain.white",
+ "walls": {
+  "default": {
+   "exterior": 20,
+   "interior": 10
+  },
+  "limits": [
+   2,
+   40
+  ],
+  "color": "#333333"
+ },
+ "doors": {
+  "default": {
+   "small": 30,
+   "medium": 40,
+   "large": 50
+  },
+  "limits": [
+   10,
+   200
+  ],
+  "color": "#FF0000",
+  "gap_color": "#FFFFFF"
+ },
+ "windows": {
+  "outer": "#0000AA",
+  "inner": "#AAAAFF"
+ },
+ "nodes": {
+  "single": 20,
+  "multi": 30,
+  "fill": "#FFFFFF",
+  "stroke": "#000000"
+ },
+ "seat_label": "S{n}",
+ "desks": {
+  "min_gap": 10,
+  "may_touch": [],
+  "touch_overlap": 0,
+  "touch_overlap_exempt": []
+ },
+ "draw_first": [],
+ "zones": {
+  "area": {
+   "label": "Area",
+   "capacity": null,
+   "color": "#123456",
+   "holds_furniture": true
+  },
+  "quiet": {
+   "label": "Quiet Room",
+   "capacity": 4,
+   "color": "#654321",
+   "holds_furniture": false
+  }
+ },
+ "zone_color": "#999999",
+ "icons": {
+  "sizes": {
+   "item": 30,
+   "room": 50,
+   "large": 70
+  },
+  "large_zone": 400,
+  "item_icons": [
+   "exit"
+  ]
+ },
+ "text": {
+  "font": "Georgia, serif",
+  "color": "#111111",
+  "halo": "#FFFFFF"
+ },
+ "background": "#FAFAFA",
+ "stairs": {
+  "fill": "#EEEEEE",
+  "step": "#AAAAAA",
+  "rail": "#CCCCCC",
+  "arrow": "#555555"
+ },
+ "counters": {
+  "counter": [
+   "#DDDDDD",
+   "#AAAAAA"
+  ]
+ },
+ "floors": {
+  "porcelain": {
+   "white": [
+    "#F4F4F4",
+    "#F0F0F0",
+    "#F8F8F8",
+    "#CCCCCC"
+   ]
+  }
+ },
+ "index": {
+  "first": [
+   "pod/standard"
+  ]
+ }
+}

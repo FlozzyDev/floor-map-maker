@@ -1,0 +1,7 @@
+<svg width="96" height="64" viewBox="0 0 96 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="wing">
+<rect class="neutral" x="35" y="12" width="26" height="20" rx="6" fill="#8A8578" transform="rotate(0 48 22)"/>
+<path id="baseVisual" class="themeable-2" d="M48 62L4 37L13 15L48 35L83 15L92 37Z" fill="#B3AC9E" stroke="#8A8578" stroke-width="1.5" stroke-linejoin="round"/>
+<circle id="portrait" cx="48" cy="20" r="11" fill="none"/>
+</g>
+</svg>

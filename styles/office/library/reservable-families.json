@@ -1,0 +1,24 @@
+{
+ "note": "Object families that may be made bookable. Everything else has no toggle; icons never do.",
+ "families": [
+  "desk",
+  "spot",
+  "parkingSpace",
+  "chair",
+  "couch",
+  "bench",
+  "beanBag",
+  "phoneBooth",
+  "lockers",
+  "parcelLocker",
+  "table",
+  "squareTableChairs",
+  "roundTableChairs",
+  "tableBenches",
+  "rowSeating",
+  "meetingPod",
+  "counterTable",
+  "rectTableChairs",
+  "cubicle"
+ ]
+}

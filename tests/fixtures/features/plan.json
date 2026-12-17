@@ -1,0 +1,469 @@
+{
+ "image": "features.png",
+ "image_size": [
+  1200,
+  900
+ ],
+ "desk_width": 40,
+ "desk_template": "desk/wide",
+ "expected_seats": 22,
+ "count_note": "every piece below, counted by hand",
+ "wall_thickness": {
+  "exterior": 8,
+  "interior": 4
+ },
+ "door_lengths": {
+  "small": 20,
+  "medium": 26,
+  "large": 32
+ },
+ "walls": [
+  {
+   "type": "exterior",
+   "points": [
+    [
+     20,
+     20
+    ],
+    [
+     1180,
+     20
+    ],
+    [
+     1180,
+     880
+    ],
+    [
+     20,
+     880
+    ],
+    [
+     20,
+     20
+    ]
+   ]
+  },
+  {
+   "type": "interior",
+   "points": [
+    [
+     600,
+     20
+    ],
+    [
+     600,
+     400
+    ]
+   ]
+  },
+  {
+   "type": "interior",
+   "points": [
+    [
+     20,
+     400
+    ],
+    [
+     600,
+     400
+    ]
+   ]
+  },
+  {
+   "type": "interior",
+   "points": [
+    [
+     900,
+     20
+    ],
+    [
+     900,
+     300
+    ],
+    [
+     1180,
+     300
+    ]
+   ]
+  },
+  {
+   "type": "interior",
+   "points": [
+    [
+     610,
+     410
+    ],
+    [
+     1180,
+     410
+    ]
+   ]
+  }
+ ],
+ "doors": [
+  {
+   "at": [
+    600,
+    200
+   ]
+  },
+  {
+   "at": [
+    300,
+    400
+   ],
+   "size": "small"
+  },
+  {
+   "at": [
+    900,
+    150
+   ],
+   "size": "large",
+   "double": true
+  },
+  {
+   "at": [
+    600,
+    880
+   ]
+  }
+ ],
+ "openings": [
+  {
+   "at": [
+    1040,
+    300
+   ],
+   "width": 30
+  }
+ ],
+ "windows": [
+  [
+   [
+    100,
+    20
+   ],
+   [
+    300,
+    20
+   ]
+  ],
+  [
+   [
+    20,
+    500
+   ],
+   [
+    20,
+    700
+   ]
+  ]
+ ],
+ "rooms": [
+  {
+   "name": "Office A",
+   "category": "office",
+   "rect": [
+    20,
+    20,
+    600,
+    400
+   ]
+  },
+  {
+   "name": "Meeting Room 1",
+   "category": "room",
+   "polygon": [
+    [
+     900,
+     20
+    ],
+    [
+     1180,
+     20
+    ],
+    [
+     1180,
+     300
+    ],
+    [
+     900,
+     300
+    ]
+   ],
+   "label_at": [
+    1040,
+    160
+   ]
+  },
+  {
+   "name": "Break Room",
+   "category": "aoi",
+   "rect": [
+    620,
+    420,
+    1180,
+    880
+   ],
+   "label_scale": 0.9
+  }
+ ],
+ "sizes": {
+  "pottedPlant/large": 30
+ },
+ "desk_blocks": [
+  {
+   "template": "desk/wide",
+   "rotation": 0,
+   "xs": [
+    60,
+    110
+   ],
+   "ys": [
+    460
+   ]
+  }
+ ],
+ "desks": [
+  {
+   "template": "cubicle/row-04",
+   "at": [
+    200,
+    560
+   ]
+  },
+  {
+   "template": "cubicle/pack-08",
+   "at": [
+    200,
+    650
+   ]
+  },
+  {
+   "template": "cubicle/pinwheel",
+   "at": [
+    450,
+    520
+   ]
+  },
+  {
+   "template": "desk/standard",
+   "at": [
+    450,
+    650
+   ],
+   "rotation": 90,
+   "flip": true,
+   "unreservable": [
+    1
+   ],
+   "note": "hot desk"
+  },
+  {
+   "template": "desk/wide",
+   "at": [
+    300,
+    760
+   ],
+   "width": 50
+  }
+ ],
+ "objects": [
+  {
+   "template": "rug/large",
+   "at": [
+    800,
+    600
+   ]
+  },
+  {
+   "template": "couch/small",
+   "at": [
+    800,
+    520
+   ],
+   "reservable": {
+    "mode": "single"
+   },
+   "label": "Couch 1"
+  },
+  {
+   "template": "table/round",
+   "at": [
+    1000,
+    600
+   ],
+   "reservable": {
+    "mode": "multi",
+    "slots": 4
+   },
+   "label": "Big table"
+  },
+  {
+   "template": "pottedPlant/large",
+   "at": [
+    700,
+    820
+   ],
+   "rotation": 45,
+   "flip": true
+  },
+  {
+   "template": "chair/standard",
+   "at": [
+    1100,
+    820
+   ],
+   "width": 30
+  }
+ ],
+ "counters": [
+  {
+   "rect": [
+    620,
+    860,
+    800,
+    878
+   ],
+   "kind": "counter"
+  },
+  {
+   "rect": [
+    800,
+    860,
+    900,
+    878
+   ],
+   "kind": "cabinet"
+  },
+  {
+   "rect": [
+    1160,
+    420,
+    1178,
+    600
+   ],
+   "kind": "panel"
+  }
+ ],
+ "stairs": [
+  {
+   "kind": "switchback",
+   "rect": [
+    30,
+    820,
+    130,
+    875
+   ],
+   "up": "n",
+   "start": "left"
+  },
+  {
+   "kind": "straight",
+   "rect": [
+    140,
+    820,
+    200,
+    875
+   ],
+   "up": "e"
+  },
+  {
+   "kind": "curved",
+   "centre": [
+    400,
+    820
+   ],
+   "r": [
+    20,
+    50
+   ],
+   "angles": [
+    180,
+    270
+   ],
+   "up": "cw"
+  },
+  {
+   "kind": "spiral",
+   "centre": [
+    520,
+    820
+   ],
+   "r": 40,
+   "up": "ccw"
+  }
+ ],
+ "fillers": [
+  {
+   "rect": [
+    590,
+    20,
+    610,
+    40
+   ]
+  },
+  {
+   "polygon": [
+    [
+     880,
+     280
+    ],
+    [
+     920,
+     280
+    ],
+    [
+     920,
+     320
+    ]
+   ]
+  }
+ ],
+ "icons": [
+  {
+   "template": "icon/printer",
+   "name": "Printer",
+   "at": [
+    560,
+    460
+   ]
+  },
+  {
+   "template": "icon/kitchen",
+   "name": "Break Room",
+   "at": [
+    900,
+    700
+   ]
+  },
+  {
+   "template": "icon/elevator",
+   "name": "Elevator",
+   "at": [
+    1100,
+    700
+   ],
+   "size": "item"
+  },
+  {
+   "template": "icon/restroom",
+   "name": "Restroom",
+   "at": [
+    300,
+    450
+   ]
+  }
+ ],
+ "floor": "planks.oak",
+ "missing": [
+  {
+   "what": "piano",
+   "at": [
+    700,
+    700
+   ]
+  }
+ ]
+}
